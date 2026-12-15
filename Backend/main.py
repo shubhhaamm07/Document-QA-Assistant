@@ -42,8 +42,33 @@ def upload_File(file:UploadFile = File(...) ):
                 "page_number" : page.number + 1,
                  "text": page.get_text() 
             })
+    # This is the functoion of converting the text into chunkcs 
+    def create_chunks(pages):
+        chunks = []
+        chunk_size = 800
+        overlap = 150
+        step = chunk_size - overlap
+        for page in pages:
+            text = page["text"]
+            for start in range(0, len(text), step):
+                end = start + chunk_size
+                chunk_text = text[start:end]
+
+                if chunk_text.strip():
+                    chunks.append({
+                        "chunk_id": len(chunks) + 1,
+                        "page_number": page["page_number"],
+                        "text": chunk_text
+                    })
+
+                if end >= len(text):
+                    break
+
+        return chunks
+    chunks = create_chunks(pages)
     return{
         "filename": file.filename,
         "total_pages": len(pages),
-        "pages": pages
+        "total_chunks": len(chunks),
+        "chunks": chunks
     }
