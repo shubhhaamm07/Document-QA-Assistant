@@ -1,4 +1,5 @@
 from fastapi import FastAPI, File, UploadFile, HTTPException
+from embedding import generate
 import pymupdf
 app = FastAPI()
 @app.get("/")
@@ -66,9 +67,18 @@ def upload_File(file:UploadFile = File(...) ):
 
         return chunks
     chunks = create_chunks(pages)
+    
+    if not chunks:
+        raise HTTPException(
+            status_code=400,
+            detail="No readable text found in this PDF"
+        )
+    chunks_embedding = generate(chunks)
     return{
         "filename": file.filename,
         "total_pages": len(pages),
         "total_chunks": len(chunks),
-        "chunks": chunks
+        "total_embeddings": len(chunks_embedding),
+        "embedding_dimensions": int(chunks_embedding.shape[1]),
+        "first_embedding_preview": chunks_embedding[0][:5].tolist()
     }
