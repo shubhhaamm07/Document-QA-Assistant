@@ -1,7 +1,8 @@
 from fastapi import FastAPI, File, UploadFile, HTTPException
 from uuid import UUID
 from pydantic import BaseModel, Field
-
+import logging
+from llm import generate_answer
 from embedding import embeded_Ques, generate
 from vector_store import save_document, search_document
 
@@ -135,4 +136,46 @@ def search_pdf(request: SearchRequest):
     return {
         "question": question,
         "results": results
+    }
+@app.post("/ask")
+def ask_pdf(request: SearchRequest):
+    question = request.question.strip()
+
+    if not question:
+        raise HTTPException(
+            status_code=400,
+            detail="Question cannot be blank"
+        )
+
+    # Convert the question into an embedding.
+    question_embedding = embeded_Ques(question)
+
+    # Retrieve matching chunks from this document.
+    try:
+        chunks = search_document(
+            request.document_id.hex,
+            question_embedding
+        )
+    except FileNotFoundError:
+        raise HTTPException(
+            status_code=404,
+            detail="Document not found. Upload it first."
+        )
+
+    # Generate an answer from the retrieved text.
+    try:
+        answer = generate_answer(question, chunks)
+    except Exception:
+        logging.exception("Answer generation failed")
+        raise HTTPException(
+            status_code=502,
+            detail="Answer generation failed. Check the backend terminal."
+        )
+
+    return {
+        "question": question,
+        "answer": answer,
+        "retrieved_pages": sorted({
+            chunk["page_number"] for chunk in chunks
+        })
     }
