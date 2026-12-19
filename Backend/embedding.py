@@ -12,3 +12,5 @@ def generate(chunks):
         texts.append(chunck["text"])
     embedding = model.encode(texts)
     return embedding
+def embeded_Ques(question):
+    return model.encode([question])
