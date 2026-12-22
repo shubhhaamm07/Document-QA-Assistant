@@ -2,7 +2,7 @@ from fastapi import FastAPI, File, UploadFile, HTTPException
 from uuid import UUID
 from pydantic import BaseModel, Field
 import logging
-from llm import generate_answer
+from llm import GeminiUnavailableError, generate_answer
 from embedding import embeded_Ques, generate
 from vector_store import save_document, search_document
 
@@ -165,6 +165,8 @@ def ask_pdf(request: SearchRequest):
     # Generate an answer from the retrieved text.
     try:
         answer = generate_answer(question, chunks)
+    except GeminiUnavailableError as error:
+        raise HTTPException(status_code=503, detail=str(error)) from error
     except Exception:
         logging.exception("Answer generation failed")
         raise HTTPException(

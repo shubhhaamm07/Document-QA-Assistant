@@ -1,0 +1,312 @@
+[
+  {
+    "chunk_id": 1,
+    "page_number": 1,
+    "text": "Elite Resume-Building\nProject Generator\nMERN Stack • Cloud • DevOps • SRE\n15 Production-Grade Projects That Make Recruiters Say:\n“This candidate has real-world engineering skills.”\nRoles Covered:\nSoftware Engineer\nFull Stack Developer\nCloud Engineer\nDevOps Engineer\nSRE\nReviewed from a FAANG-Level Principal Architect Perspective\nStack: React • Next.js • Node.js • MongoDB • Redis • AWS • Kubernetes • Terraform\n"
+  },
+  {
+    "chunk_id": 2,
+    "page_number": 2,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nContents\n1\nTechnology Stack Overview\n1\n2\nThe 15 Elite Projects\n1\n2.1\nProject 1 — Multi-Tenant SaaS Platform . . . . . . . . . . . . . . . . . . . . . .\n1\n2.1.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n1\n2.1.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n1\n2.1.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n2\n2.1.4\nDevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n2\n2.1.5\nSecurity Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n2\n2.1.6\nScalability Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n3\n2.1.7\nMonitoring\n. . . . . . . . . . . . . . . ."
+  },
+  {
+    "chunk_id": 3,
+    "page_number": 2,
+    "text": " . . . . .\n2\n2.1.6\nScalability Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n3\n2.1.7\nMonitoring\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n3\n2.2\nProject 2 — Cloud Cost Optimization Dashboard (FinOps) . . . . . . . . . . . .\n3\n2.2.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n3\n2.2.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n4\n2.2.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n4\n2.2.4\nDevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n4\n2.2.5\nSecurity Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n4\n2.2.6\nUnique UI Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . .\n5\n2.3\nProj"
+  },
+  {
+    "chunk_id": 4,
+    "page_number": 2,
+    "text": " . . . . . . . . . . . . . . . . . . . . . . . . . . .\n4\n2.2.6\nUnique UI Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . .\n5\n2.3\nProject 3 — Enterprise Incident Management Platform . . . . . . . . . . . . . .\n5\n2.3.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n5\n2.3.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n5\n2.3.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n6\n2.3.4\nDevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n6\n2.3.5\nMonitoring\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n6\n2.4\nProject 4 — Internal Developer Platform (IDP) . . . . . . . . . . . . . . . . . .\n6\n2.4.1\nProblem Statement . . . . . . . . . . . . . . "
+  },
+  {
+    "chunk_id": 5,
+    "page_number": 2,
+    "text": ". . . .\n6\n2.4\nProject 4 — Internal Developer Platform (IDP) . . . . . . . . . . . . . . . . . .\n6\n2.4.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n6\n2.4.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n2.4.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n2.4.4\nDevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n2.4.5\nUnique UI Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . .\n7\n2.5\nProject 5 — Kubernetes Management Platform\n. . . . . . . . . . . . . . . . . .\n8\n2.5.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n2.5.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n2.5.3\nCloud Arc"
+  },
+  {
+    "chunk_id": 6,
+    "page_number": 2,
+    "text": " . . . . . . . . . . . . . . . . . . . . . . .\n8\n2.5.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n2.5.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n2.5.4\nDevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n8\n2.5.5\nMonitoring\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n9\n2.6\nProject 6 — DevOps Automation Platform . . . . . . . . . . . . . . . . . . . . .\n9\n2.6.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n9\n2.6.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n9\n2.6.3\nCloud & DevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . .\n10\n2.7\nProject 7 — Security Compliance Dashboard . . . . . . . ."
+  },
+  {
+    "chunk_id": 7,
+    "page_number": 2,
+    "text": ".\n9\n2.6.3\nCloud & DevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . .\n10\n2.7\nProject 7 — Security Compliance Dashboard . . . . . . . . . . . . . . . . . . . .\n10\n2.7.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n10\n2.7.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n10\n2.7.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n10\n2.8\nProject 8 — Real-Time Logistics Tracking Platform . . . . . . . . . . . . . . . .\n11\n2.8.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n11\ni\n"
+  },
+  {
+    "chunk_id": 8,
+    "page_number": 3,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\n2.8.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n11\n2.8.3\nCloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n11\n2.8.4\nUnique UI Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . .\n11\n2.9\nProject 9 — Distributed Job Processing System . . . . . . . . . . . . . . . . . .\n12\n2.9.1\nProblem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n12\n2.9.2\nSystem Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n12\n2.9.3\nCloud & DevOps Architecture . . . . . . . . . . . . . . . . . . . . . . . .\n12\n2.10 Project 10 — API Gateway Management Platform\n. . . . . . . . . . . . . . . .\n13\n2.10.1 Problem Statement . . ."
+  },
+  {
+    "chunk_id": 9,
+    "page_number": 3,
+    "text": ". . . . . . . . . . . . . . . .\n12\n2.10 Project 10 — API Gateway Management Platform\n. . . . . . . . . . . . . . . .\n13\n2.10.1 Problem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n13\n2.10.2 System Design\n. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n13\n2.10.3 Cloud Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n13\n2.11 Projects 11–15 — Rapid Summaries . . . . . . . . . . . . . . . . . . . . . . . . .\n14\n2.11.1 Project 11 — Infrastructure Monitoring System . . . . . . . . . . . . . .\n14\n2.11.2 Project 12 — CI/CD Management Dashboard . . . . . . . . . . . . . . .\n14\n2.11.3 Project 13 — Cloud Resource Governance Platform . . . . . . . . . . . .\n14\n2.11.4 Project 14 — Multi-Cloud Resource Manager\n. . . . . . . . . . . . . . ."
+  },
+  {
+    "chunk_id": 10,
+    "page_number": 3,
+    "text": "ject 13 — Cloud Resource Governance Platform . . . . . . . . . . . .\n14\n2.11.4 Project 14 — Multi-Cloud Resource Manager\n. . . . . . . . . . . . . . .\n14\n2.11.5 Project 15 — FinOps Analytics System . . . . . . . . . . . . . . . . . . .\n14\n3\nGlobal UI Design System\n15\n4\nTop 5 Projects by Role — Hiring Probability Matrix\n16\n5\nResume & Interview Coverage Map\n17\n6\nWhat NOT to Build — Disqualifiers\n17\n7\nProject Timeline & Priority Guide\n18\n8\nFinal Architect’s Note\n18\nii\n"
+  },
+  {
+    "chunk_id": 11,
+    "page_number": 4,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nTechnology Stack Overview\nComplete Technology Arsenal\nCategory\nTechnologies\nFrontend\nReact\nNext.js\nTailwind CSS\nGlassmorphism UI\nFramer Motion\nRedux Toolkit\nBackend\nNode.js\nExpress.js\nMongoDB\nRedis\nCloud\nAWS (EC2, EKS, ECS, Lambda, S3, RDS, DynamoDB, VPC, IAM. . . )\nDevOps\nDocker\nKubernetes\nJenkins\nGitHub Actions\nTerraform\nAnsible\nNginx\nMonitoring\nPrometheus\nGrafana\nELK Stack\nCloudWatch\nX-Ray\nSecurity\nIAM\nKMS\nSecrets Manager\nMFA\nJWT\nRBAC\nMessaging\nSNS\nSQS\nEventBridge\nCI/CD\nJenkins\nGitHub Actions\nDocker Hub\nThe 15 Elite Projects\nProject 1 — Multi-Tenant SaaS Platform\nMulti-Tenant SaaS Platform with Isolated Billing & RBAC\nProblem Statement\nEnterprises need software that serves multiple organisations (tenants) from a"
+  },
+  {
+    "chunk_id": 12,
+    "page_number": 4,
+    "text": "ulti-Tenant SaaS Platform with Isolated Billing & RBAC\nProblem Statement\nEnterprises need software that serves multiple organisations (tenants) from a single\ndeployment while guaranteeing complete data isolation, customisable roles, and per-tenant\nbilling. This platform provides a white-labelled B2B SaaS foundation with plug-in feature\nmodules.\nSystem Design\nHigh-Level Architecture\n• API Gateway Layer: AWS API Gateway + Nginx reverse proxy for tenant\nrouting\n• Auth Service: JWT + OIDC, per-tenant SSO (SAML/OAuth2), MFA\n• Core Services: Tenant Manager, Billing Service, RBAC Engine, Feature Flags\n• Data Layer: MongoDB Atlas (per-tenant databases), Redis (session/cache), S3\n(assets)\n• Async Layer: SQS + EventBridge for billing events, email queues\n1\n"
+  },
+  {
+    "chunk_id": 13,
+    "page_number": 5,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nLow-Level Architecture\n• Tenant resolution via subdomain header (X-Tenant-ID)\n• Mongoose connection pooling per tenant with lazy initialisation\n• Redis namespace isolation: tenant:{id}:session:{token}\n• Stripe Billing webhooks →SQS →Lambda →MongoDB usage records\n• Feature flag service backed by DynamoDB for zero-downtime rollout\nDatabase Design\n• tenants — id, name, plan, billing_status, feature_flags, created_at\n• users — id, tenant_id, email, roles[], hashed_pwd, mfa_secret\n• subscriptions — tenant_id, stripe_id, plan, seats, next_billing\n• audit_logs — tenant_id, actor, action, resource, timestamp\n• DynamoDB: feature flag table (low-latency reads, TTL-based overrides)\nAPI Design\n• POST /auth/login — returns shor"
+  },
+  {
+    "chunk_id": 14,
+    "page_number": 5,
+    "text": "ctor, action, resource, timestamp\n• DynamoDB: feature flag table (low-latency reads, TTL-based overrides)\nAPI Design\n• POST /auth/login — returns short-lived JWT + refresh token\n• GET /tenants/{id}/users — paginated, RBAC-gated\n• POST /billing/upgrade — plan change + Stripe session\n• GET /features/{tenantId} — feature flag snapshot\n• POST /audit/query — admin-only log search with filters\nCloud Architecture\n• VPC: Public subnets (ALB, NAT GW), Private subnets (EKS nodes, RDS, Elasti-\nCache)\n• Security Groups: ALB →EKS only; EKS →DB only; no direct internet to DB\n• IAM: Separate roles — TenantService, BillingService, AuditService; least-privilege\npolicies\n• S3: Per-tenant bucket prefix + KMS server-side encryption; lifecycle policies for\narchival\n• Auto Scaling: EKS Cluster Autoscaler + HPA "
+  },
+  {
+    "chunk_id": 15,
+    "page_number": 5,
+    "text": "ge\npolicies\n• S3: Per-tenant bucket prefix + KMS server-side encryption; lifecycle policies for\narchival\n• Auto Scaling: EKS Cluster Autoscaler + HPA on CPU/memory; ALB target\ntracking\nDevOps Architecture\n• Multi-stage Dockerfile (node:alpine builder →distroless runtime)\n• Helm charts per microservice; values overrides per environment\n• Jenkins pipeline: lint →unit tests →integration tests →Docker build →push →\nHelm upgrade\n• Blue/Green via AWS CodeDeploy on EKS; canary via Argo Rollouts (10% →30%\n→100%)\n• Terraform modules: vpc, eks, rds, redis, iam; remote state in S3 + DynamoDB\nlock\n• Rollback: helm rollback $RELEASE 0 in pipeline failure stage\nSecurity Architecture\n• JWT RS256 (asymmetric) with 15-min expiry; refresh token rotation\n2\n"
+  },
+  {
+    "chunk_id": 16,
+    "page_number": 6,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\n• RBAC engine: Owner →Admin →Manager →Member →Viewer hierarchy\n• All secrets in AWS Secrets Manager; injected at pod start via External Secrets\nOperator\n• KMS CMK for S3 encryption; envelope encryption for sensitive DB fields\n• OWASP: input validation (Joi), SQL/NoSQL injection prevention, CSRF tokens,\nrate limiting (Redis sliding window)\nScalability Features\n• Redis: tenant-level caching with TTL; pub/sub for real-time seat count updates\n• SQS + Lambda for async billing jobs (decoupled, retry-safe)\n• Microservices: Auth, Tenant, Billing, Notification, Audit — independently deploy-\nable\n• Horizontal scaling via EKS HPA; database sharding by tenant tier\nMonitoring\n• Prometheus custom metrics: active_tenants, api_lat"
+  },
+  {
+    "chunk_id": 17,
+    "page_number": 6,
+    "text": "dently deploy-\nable\n• Horizontal scaling via EKS HPA; database sharding by tenant tier\nMonitoring\n• Prometheus custom metrics: active_tenants, api_latency_p99, failed_logins\n• Grafana dashboards: Tenant Health, Billing Revenue, API Performance\n• ELK Stack: structured JSON logs with tenant_id field for log isolation\n• CloudWatch Alarms: Lambda errors, SQS queue depth, RDS connections\n• AWS X-Ray: distributed traces across Auth →Billing →Notification flow\nDifficulty & Impact Scores\nDevelopment Difficulty: 9/10\nCloud Difficulty: 9/10\nDevOps Difficulty: 8/10\nResume Impact: 10/10\nEstimated Build Time: 8–12 weeks\nWhy Recruiters Love It: Multi-tenancy is a senior-level concept; billing + RBAC +\nisolation proves enterprise thinking.\nProject 2 — Cloud Cost Optimization Dashboard (FinOps)\nFinOps Clo"
+  },
+  {
+    "chunk_id": 18,
+    "page_number": 6,
+    "text": "cy is a senior-level concept; billing + RBAC +\nisolation proves enterprise thinking.\nProject 2 — Cloud Cost Optimization Dashboard (FinOps)\nFinOps Cloud Cost Intelligence & Optimization Platform\nProblem Statement\nCloud bills are unpredictable. Engineering teams lack visibility into cost attribution per\nteam, service, or environment. This platform ingests AWS Cost Explorer data, identifies\nwaste (idle EC2, oversized RDS, orphaned EBS), and generates automated rightsizing\nrecommendations with projected savings.\n3\n"
+  },
+  {
+    "chunk_id": 19,
+    "page_number": 7,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nSystem Design\nHigh-Level Architecture\n• Data Ingestion: AWS Cost & Usage Reports (CUR) →S3 →Lambda →\nMongoDB\n• Analytics Engine: Node.js service querying CUR + Cost Explorer API\n• Recommendation Engine: Rule-based + ML heuristics on usage patterns\n• Alert System: Budget breach →SNS →SQS →Email/Slack notification\n• Frontend: Next.js dashboard with real-time cost burn charts\nDatabase Design\n• cost_records — account_id, service, region, cost, usage, date\n• budgets — team, environment, monthly_limit, alert_threshold\n• recommendations — resource_id, type, current_cost, projected_saving, status\n• anomalies — detected_at, service, spike_pct, resolved_at\nAPI Design\n• GET /costs/summary?period=30d — aggregated cost breakdow"
+  },
+  {
+    "chunk_id": 20,
+    "page_number": 7,
+    "text": "jected_saving, status\n• anomalies — detected_at, service, spike_pct, resolved_at\nAPI Design\n• GET /costs/summary?period=30d — aggregated cost breakdown\n• GET /costs/by-service — treemap data for cost distribution\n• GET /recommendations — list of savings opportunities\n• POST /budgets — create team budget with alert rules\n• GET /anomalies/live — SSE stream for real-time cost spikes\nCloud Architecture\n• CUR delivered to S3 bucket; S3 event →Lambda ingest pipeline\n• IAM Role with ce:GetCostAndUsage + ce:GetRecommendations — read-only\nbilling role\n• DynamoDB for budget thresholds (single-digit ms reads for alert checks)\n• EventBridge scheduled rule (daily) →Lambda →anomaly detection job\n• CloudWatch custom metrics: CostSpike, BudgetUtilisation\nDevOps Architecture\n• Terraform provisions Cost Exp"
+  },
+  {
+    "chunk_id": 21,
+    "page_number": 7,
+    "text": "e (daily) →Lambda →anomaly detection job\n• CloudWatch custom metrics: CostSpike, BudgetUtilisation\nDevOps Architecture\n• Terraform provisions Cost Explorer IAM role, S3 CUR bucket, Lambda functions,\nDynamoDB tables\n• GitHub Actions: test →build →ECR push →ECS deploy (Fargate)\n• Canary deployment on ECS with weighted target groups (10%/90%)\n• Ansible playbooks for EC2 bastion host configuration\nSecurity Architecture\n• Least-privilege IAM: billing-read role assumed by Lambda via STS\n• S3 CUR bucket: block public access, KMS encryption, access logging\n• JWT-based API auth; RBAC: FinOps Admin, Team Lead, Viewer\n• Secrets Manager: Slack webhook URL, DB credentials\n4\n"
+  },
+  {
+    "chunk_id": 22,
+    "page_number": 8,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nUnique UI Requirements\n• Palette: #0D1B2A background, #00B4D8 accent, #F4A261 for cost alerts\n• Real-time cost burn-down gauge with animated needle\n• Treemap for service cost distribution (D3.js)\n• Glassmorphic recommendation cards with savings badge\n• Dark-themed heatmap calendar for daily cost patterns\nDifficulty & Impact Scores\nDevelopment Difficulty: 8/10\nCloud Difficulty: 9/10\nDevOps Difficulty: 7/10\nResume Impact: 10/10\nEstimated Build Time: 6–9 weeks\nProject 3 — Enterprise Incident Management Platform\nEnterprise Incident Management & Post-Mortem Platform (SRE-Grade)\nProblem Statement\nWhen production systems fail, teams need a structured, fast, and auditable process to\ndetect, escalate, resolve, and learn. Th"
+  },
+  {
+    "chunk_id": 23,
+    "page_number": 8,
+    "text": "rade)\nProblem Statement\nWhen production systems fail, teams need a structured, fast, and auditable process to\ndetect, escalate, resolve, and learn. This platform replicates the incident lifecycle used by\ncompanies like PagerDuty and OpsGenie, built from scratch with full AWS integration.\nSystem Design\nHigh-Level Architecture\n• Alert Ingestion: CloudWatch Alarms + Prometheus Alertmanager →webhook\n→Incident Service\n• On-Call Engine: Rotation scheduler, escalation policies, SNS/SMS notifications\n• War Room: Real-time collaborative timeline (WebSocket via Socket.io)\n• Post-Mortem: Structured template editor with AI-assisted RCA generation\n• Metrics: MTTD, MTTR, SLA breach tracking per service\nDatabase Design\n• incidents — id, title, severity (P0–P3), status, created_at, resolved_at, mttr\n• tim"
+  },
+  {
+    "chunk_id": 24,
+    "page_number": 8,
+    "text": "cs: MTTD, MTTR, SLA breach tracking per service\nDatabase Design\n• incidents — id, title, severity (P0–P3), status, created_at, resolved_at, mttr\n• timeline_events — incident_id, actor, action, timestamp, note\n• on_call_schedules — team_id, rotation[], override_slots\n• post_mortems — incident_id, impact, root_cause, action_items[], published\n• sla_configs — service, p0_response_sla, p1_response_sla, uptime_target\nAPI Design\n• POST /incidents — create from alert payload\n• PATCH /incidents/{id}/status — acknowledge, resolve, close\n• GET /incidents/{id}/timeline — sorted event stream\n• POST /oncall/{teamId}/notify — trigger escalation chain\n• GET /metrics/sla?service={name}&period=30d — SLA report\n5\n"
+  },
+  {
+    "chunk_id": 25,
+    "page_number": 9,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nCloud Architecture\n• EKS for all microservices; ALB Ingress Controller with path-based routing\n• ElastiCache Redis Cluster for real-time war room pub/sub\n• SNS Topics per severity tier; Lambda subscriber for PagerDuty/Slack bridge\n• CloudWatch →EventBridge →SQS →Incident Service ingest queue\n• RDS Aurora (PostgreSQL) for relational on-call schedule data + ACID guarantees\nDevOps Architecture\n• Jenkins Multibranch Pipeline: PR checks →staging deploy →smoke tests →\nproduction\n• Helm chart with configurable environment values; secrets via External Secrets\nOperator\n• Blue/Green deployment with ALB weighted routing; health-check gate before full\ncutover\n• Terraform: EKS cluster, RDS Aurora, ElastiCache, SNS, SQS, Lambda\n"
+  },
+  {
+    "chunk_id": 26,
+    "page_number": 9,
+    "text": "Green deployment with ALB weighted routing; health-check gate before full\ncutover\n• Terraform: EKS cluster, RDS Aurora, ElastiCache, SNS, SQS, Lambda\n• Rollback: Helm history + automated rollback on failed health checks\nMonitoring\n• Prometheus: incident_open_count, p0_response_time, escalation_count\n• Grafana: SRE Golden Signals dashboard (Latency, Traffic, Errors, Saturation)\n• ELK: full-text search on incident timelines and post-mortem documents\n• CloudWatch Synthetic Canaries for uptime monitoring of critical endpoints\n• X-Ray tracing on alert ingestion →notification →acknowledgement path\nDifficulty & Impact Scores\nDevelopment Difficulty: 9/10\nCloud Difficulty: 8/10\nDevOps Difficulty: 9/10\nResume Impact: 10/10\nEstimated Build Time: 8–12 weeks\nTop Role: SRE, DevOps Engineer\nProject 4 — I"
+  },
+  {
+    "chunk_id": 27,
+    "page_number": 9,
+    "text": "9/10\nCloud Difficulty: 8/10\nDevOps Difficulty: 9/10\nResume Impact: 10/10\nEstimated Build Time: 8–12 weeks\nTop Role: SRE, DevOps Engineer\nProject 4 — Internal Developer Platform (IDP)\nInternal Developer Platform — Self-Service Infrastructure Portal\nProblem Statement\nEngineering teams waste hours waiting for DevOps to provision environments, databases,\nor deploy services. An IDP gives developers a self-service portal to spin up cloud resources,\ndeploy services, view logs, and manage secrets — without touching the cloud console.\n6\n"
+  },
+  {
+    "chunk_id": 28,
+    "page_number": 10,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nSystem Design\nHigh-Level Architecture\n• Portal UI: Next.js SPA with service catalogue, environment dashboard, deploy-\nment pipeline view\n• Platform API: Node.js REST + GraphQL (complex resource queries)\n• Orchestration Layer: Triggers Terraform Cloud runs, Helm deployments via\nKubernetes API\n• Secrets Broker: Proxy to AWS Secrets Manager; dev gets time-bound creden-\ntials\n• Audit Trail: Every action logged to ELK with actor, action, resource, outcome\nDatabase Design\n• services — id, name, team, repo_url, tech_stack, environments[]\n• environments — service_id, type (dev/staging/prod), cluster, namespace, status\n• deployments — id, service_id, version, triggered_by, status, logs_url\n• resource_templates — name, provi"
+  },
+  {
+    "chunk_id": 29,
+    "page_number": 10,
+    "text": "v/staging/prod), cluster, namespace, status\n• deployments — id, service_id, version, triggered_by, status, logs_url\n• resource_templates — name, provider, variables_schema, terraform_module\n• access_requests — requester, resource, reason, approved_by, expires_at\nCloud Architecture\n• EKS as the deployment target; IDP backend has Kubernetes API server access via\nservice account\n• Terraform Cloud / Atlantis for GitOps-style infrastructure provisioning\n• IAM Permission Boundary on all developer-vended roles (prevents privilege escala-\ntion)\n• S3 for Terraform state; DynamoDB for state locking\n• VPC Service Endpoints: private access to S3, ECR, Secrets Manager without NAT\nDevOps Architecture\n• Backstage-inspired but custom-built; scaffolded via GitHub Actions template work-\nflows\n• Jenkins pipe"
+  },
+  {
+    "chunk_id": 30,
+    "page_number": 10,
+    "text": "crets Manager without NAT\nDevOps Architecture\n• Backstage-inspired but custom-built; scaffolded via GitHub Actions template work-\nflows\n• Jenkins pipeline as a service: developers submit a pipeline YAML; IDP renders and\nruns it\n• Canary deployments via Argo Rollouts with automatic metric-based promotion\n• Ansible for golden AMI baking (base images for EC2-backed services)\n• GitHub Actions: PR →lint/test →preview environment →merge →staging →\nproduction\nUnique UI Requirements\n• Palette: Deep space dark (#0A0E1A), electric blue (#3B82F6), emerald (#10B981)\n• Service catalogue with glassmorphic cards, health status badges, deploy buttons\n• Real-time pipeline visualisation (DAG graph with animated node states)\n• Terminal-style log streaming component (xterm.js embedded in React)\n• Resource cos"
+  },
+  {
+    "chunk_id": 31,
+    "page_number": 10,
+    "text": "time pipeline visualisation (DAG graph with animated node states)\n• Terminal-style log streaming component (xterm.js embedded in React)\n• Resource cost widget per service with trend sparklines\n7\n"
+  },
+  {
+    "chunk_id": 32,
+    "page_number": 11,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nDifficulty & Impact Scores\nDevelopment Difficulty: 10/10\nCloud Difficulty: 10/10\nDevOps Difficulty:\n10/10\nResume Impact: 10/10\nEstimated Build Time: 12–16 weeks\nTop Role: Platform Engineer, SRE, DevOps\nLead\nProject 5 — Kubernetes Management Platform\nKubernetes Cluster Management & Observability Platform\nProblem Statement\nManaging multiple Kubernetes clusters across environments is complex. Developers need\nvisibility into pod health, resource usage, HPA status, and recent events without kubectl\naccess. Ops teams need drift detection, policy enforcement, and cost attribution per\nnamespace.\nSystem Design\nHigh-Level Architecture\n• Cluster Agent: Node.js sidecar in each cluster; pushes metrics to central API\nvia secure "
+  },
+  {
+    "chunk_id": 33,
+    "page_number": 11,
+    "text": "ution per\nnamespace.\nSystem Design\nHigh-Level Architecture\n• Cluster Agent: Node.js sidecar in each cluster; pushes metrics to central API\nvia secure gRPC\n• Central API: Aggregates multi-cluster state; exposes REST + WebSocket\n• Policy Engine: OPA Gatekeeper integration; reports violations per namespace\n• Cost Allocator: Maps node costs (EC2 pricing) to namespaces via label\nselectors\n• UI: React SPA with real-time pod/node topology graph\nDatabase Design\n• clusters — id, name, region, provider, api_endpoint, agent_version, status\n• workloads — cluster_id, namespace, name, kind, replicas, ready, image, age\n• events — cluster_id, namespace, kind, reason, message, timestamp\n• policy_violations — cluster_id, namespace, policy, resource, severity, de-\ntected_at\n• cost_allocations — cluster_id, n"
+  },
+  {
+    "chunk_id": 34,
+    "page_number": 11,
+    "text": ", reason, message, timestamp\n• policy_violations — cluster_id, namespace, policy, resource, severity, de-\ntected_at\n• cost_allocations — cluster_id, namespace, date, cpu_cost, memory_cost,\ntotal_usd\nCloud Architecture\n• EKS managed clusters (dev, staging, prod); Fargate profiles for serverless pods\n• Cross-cluster IAM: central account assumes cluster-specific roles via STS\n• Prometheus federation: per-cluster Prometheus scrapes →central Thanos receiver\n• ECR for all container images; lifecycle policies for tag cleanup\n• CloudWatch Container Insights enabled on all EKS clusters for node-level metrics\nDevOps Architecture\n• Terraform EKS module with managed node groups, IRSA, add-ons (CoreDNS, VPC\nCNI, EBS CSI)\n8\n"
+  },
+  {
+    "chunk_id": 35,
+    "page_number": 12,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\n• ArgoCD for GitOps: desired state in Git →auto-sync to cluster\n• Jenkins pipeline: build →push to ECR →update Helm values →ArgoCD sync\n• Cluster upgrade blue/green: new node group →cordon old →drain →terminate\n• GitHub Actions matrix builds: test on multiple Node.js versions simultaneously\nMonitoring\n• Grafana: Kubernetes cluster overview, namespace resource quotas, HPA scaling\nevents\n• Prometheus AlertManager: PodCrashLoopBackOff, NodeNotReady, PVC full alerts\n• ELK: pod log aggregation via Fluent Bit DaemonSet →Elasticsearch\n• Distributed tracing of API calls across cluster agents via X-Ray\nDifficulty & Impact Scores\nDevelopment Difficulty: 9/10\nCloud Difficulty: 10/10\nDevOps Difficulty: 10/10\nResume Impact: 10/"
+  },
+  {
+    "chunk_id": 36,
+    "page_number": 12,
+    "text": "s cluster agents via X-Ray\nDifficulty & Impact Scores\nDevelopment Difficulty: 9/10\nCloud Difficulty: 10/10\nDevOps Difficulty: 10/10\nResume Impact: 10/10\nEstimated Build Time: 10–14 weeks\nProject 6 — DevOps Automation Platform\nDevOps Automation & Pipeline Orchestration Platform\nProblem Statement\nTeams manage dozens of Jenkins jobs, GitHub Actions workflows, and Terraform runs\nspread across tools with no unified view. This platform provides a single pane of glass to\ntrigger, monitor, and audit all automation — with approval gates, secrets injection, and\ndrift detection.\nSystem Design\nHigh-Level Architecture\n• Pipeline Hub: Integrates Jenkins API, GitHub Actions API, Terraform Cloud\nAPI\n• Trigger Service: Webhook receiver for SCM events; routes to correct pipeline\n• Approval Engine: Multi-sta"
+  },
+  {
+    "chunk_id": 37,
+    "page_number": 12,
+    "text": "I, GitHub Actions API, Terraform Cloud\nAPI\n• Trigger Service: Webhook receiver for SCM events; routes to correct pipeline\n• Approval Engine: Multi-stage approval gates with RBAC enforcement\n• Secrets Injector: Vault / AWS Secrets Manager proxy; scoped per pipeline\n• Audit Log: Immutable log of all pipeline triggers, approvals, and outcomes\nDatabase Design\n• pipelines — id, name, type, repo, trigger_config, last_run, status\n• runs — id, pipeline_id, triggered_by, status, start_time, duration, logs_url\n• approval_gates — run_id, stage, required_approvers[], approved_by, ap-\nproved_at\n• secrets_bindings — pipeline_id, secret_key, secret_arn, scope\n9\n"
+  },
+  {
+    "chunk_id": 38,
+    "page_number": 13,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nCloud & DevOps Architecture\n• Lambda functions as pipeline trigger receivers (scales to zero; cost-efficient)\n• SQS queue per pipeline type; consumers process at controlled rate\n• IAM: each pipeline gets a scoped execution role via IRSA or Lambda execution role\n• Terraform manages Jenkins EC2 instance, GitHub Actions runner pool, SQS queues\n• GitHub Actions: CI for the platform itself — dogfooding its own pipeline system\nDifficulty & Impact Scores\nDevelopment Difficulty: 8/10\nCloud Difficulty: 8/10\nDevOps Difficulty: 10/10\nResume Impact: 9/10\nEstimated Build Time: 7–10 weeks\nProject 7 — Security Compliance Dashboard\nAWS Security Compliance & Posture Management Dashboard\nProblem Statement\nSecurity teams need continu"
+  },
+  {
+    "chunk_id": 39,
+    "page_number": 13,
+    "text": "0 weeks\nProject 7 — Security Compliance Dashboard\nAWS Security Compliance & Posture Management Dashboard\nProblem Statement\nSecurity teams need continuous visibility into AWS account compliance (CIS Benchmarks,\nNIST, SOC2 controls).\nThis platform aggregates findings from AWS Security Hub,\nGuardDuty, and Config Rules, prioritises them by severity, and tracks remediation\nworkflows.\nSystem Design\nHigh-Level Architecture\n• Ingestion: AWS Security Hub findings →EventBridge →SQS →Node.js\nprocessor\n• Compliance Engine: Maps findings to CIS/NIST controls; calculates compli-\nance score\n• Remediation Tracker: Jira-integrated ticket creation; SLA tracking per finding\n• Reporting: PDF/Excel compliance reports; executive summary view\n• Alerting: Critical findings →SNS →PagerDuty/Slack in <2 minutes\nData"
+  },
+  {
+    "chunk_id": 40,
+    "page_number": 13,
+    "text": "g per finding\n• Reporting: PDF/Excel compliance reports; executive summary view\n• Alerting: Critical findings →SNS →PagerDuty/Slack in <2 minutes\nDatabase Design\n• findings — id, source, severity, control_id, resource_arn, status, detected_at\n• controls — id, framework, title, description, weight\n• compliance_scores — account_id, framework, score, date, passed, failed, un-\nknown\n• remediations — finding_id, owner, status, jira_ticket, resolved_at\nCloud Architecture\n• AWS Security Hub aggregator account pattern (Org master + member accounts)\n• GuardDuty enabled across all regions; findings aggregated via EventBridge\n• AWS Config Rules: 50+ managed rules for S3 public access, SG open ports, MFA,\netc.\n10\n"
+  },
+  {
+    "chunk_id": 41,
+    "page_number": 14,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\n• Lambda with securityhub:GetFindings read-only role; KMS-encrypted Dy-\nnamoDB findings cache\n• CloudTrail →CloudWatch Logs →Elasticsearch for API-level audit trail\nDifficulty & Impact Scores\nDevelopment Difficulty: 7/10\nCloud Difficulty: 9/10\nDevOps Difficulty: 7/10\nResume Impact: 9/10\nEstimated Build Time: 6–8 weeks\nTop Role: Cloud Security Engineer, DevSecOps\nProject 8 — Real-Time Logistics Tracking Platform\nReal-Time Logistics & Fleet Tracking Platform\nProblem Statement\nLogistics companies need live GPS tracking of thousands of vehicles, route optimisation,\nETA predictions, delivery status updates to customers, and fleet health monitoring — all\nat sub-second latency.\nSystem Design\nHigh-Level Architecture\n• IoT "
+  },
+  {
+    "chunk_id": 42,
+    "page_number": 14,
+    "text": "edictions, delivery status updates to customers, and fleet health monitoring — all\nat sub-second latency.\nSystem Design\nHigh-Level Architecture\n• IoT Ingest: Device GPS pings →AWS IoT Core →Kinesis Data Streams →\nLambda\n• Location Service: Node.js service maintains Redis GeoSet for live positions\n• Route Engine: OSRM / Google Maps Directions API for ETA recalculation\n• Notification Service: Customer delivery updates via SNS (SMS/Email/Push)\n• Analytics: Historical route data in S3 (Parquet) + Athena for query\nDatabase Design\n• vehicles — id, plate, driver_id, current_status, battery, last_ping\n• Redis GeoSet: fleet:live — vehicle_id →{lat, lng, speed, heading}\n• deliveries — id, vehicle_id, origin, destination, status, eta, customer_id\n• route_history — vehicle_id, timestamp, lat, lng, spe"
+  },
+  {
+    "chunk_id": 43,
+    "page_number": 14,
+    "text": "g, speed, heading}\n• deliveries — id, vehicle_id, origin, destination, status, eta, customer_id\n• route_history — vehicle_id, timestamp, lat, lng, speed (time-series; TTL 90d)\n• DynamoDB: delivery events table (high-write throughput, on-demand billing)\nCloud Architecture\n• Kinesis Data Streams: 10 shards →10k events/sec; Lambda consumer fan-out\n• ElastiCache Redis Cluster (6 nodes) for live geo queries: GEORADIUS commands\n• S3 + Athena: historical route analytics without a data warehouse\n• SNS FIFO topics for ordered delivery notification sequences\n• AWS IoT Core: device authentication via X.509 certs; per-device IoT policies\nUnique UI Requirements\n• Mapbox GL / Leaflet with real-time vehicle markers (WebSocket updates every 2s)\n• Glassmorphic vehicle info panels sliding from map edge\n11\n"
+  },
+  {
+    "chunk_id": 44,
+    "page_number": 15,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\n• Animated route polylines with ETA countdown\n• Fleet status heatmap for density visualisation\n• Operations centre dark dashboard: 4-panel layout (map, fleet list, alerts, KPIs)\nDifficulty & Impact Scores\nDevelopment Difficulty: 8/10\nCloud Difficulty: 9/10\nDevOps Difficulty: 7/10\nResume Impact: 9/10\nEstimated Build Time: 8–11 weeks\nProject 9 — Distributed Job Processing System\nDistributed Job Processing & Workflow Orchestration System\nProblem Statement\nData pipelines, video transcoding, report generation, and ETL jobs need a reliable\ndistributed processing system with retries, priorities, dead-letter queues, and real-time\nprogress visibility. This platform is a self-hosted Celery/BullMQ equivalent with a full\nobser"
+  },
+  {
+    "chunk_id": 45,
+    "page_number": 15,
+    "text": " retries, priorities, dead-letter queues, and real-time\nprogress visibility. This platform is a self-hosted Celery/BullMQ equivalent with a full\nobservability dashboard.\nSystem Design\nHigh-Level Architecture\n• Job Queue: SQS Standard + FIFO queues per job type; priority via multiple\nqueues\n• Worker Fleet: ECS Fargate tasks auto-scaled on SQS queue depth (Application\nAuto Scaling)\n• Scheduler: EventBridge cron rules →Lambda →SQS enqueue\n• State Store: DynamoDB for job state; Redis for real-time progress pub/sub\n• Dead Letter Queue: SQS DLQ →Lambda analyser →alert + manual retry\nUI\nDatabase Design\n• jobs — id, type, payload, status, priority, attempts, created_at, completed_at\n• job_logs — job_id, timestamp, level, message, worker_id\n• schedules — id, cron_expression, job_type, payload_templ"
+  },
+  {
+    "chunk_id": 46,
+    "page_number": 15,
+    "text": "ttempts, created_at, completed_at\n• job_logs — job_id, timestamp, level, message, worker_id\n• schedules — id, cron_expression, job_type, payload_template, active\n• workers — id, type, status, current_job, processed_count, error_count\nCloud & DevOps Architecture\n• ECS Service Auto Scaling: SQS ApproximateNumberOfMessages custom metric\ntarget\n• Lambda functions: job scheduler, DLQ analyser, result notifier\n• Terraform: SQS queues (with DLQ), ECS cluster, task definitions, Auto Scaling\npolicies\n• GitHub Actions: build worker Docker image →ECR →trigger ECS task definition\nupdate\n• Blue/Green ECS deploy via CodeDeploy; health check: /health endpoint on worker\n12\n"
+  },
+  {
+    "chunk_id": 47,
+    "page_number": 16,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nDifficulty & Impact Scores\nDevelopment Difficulty: 8/10\nCloud Difficulty: 8/10\nDevOps Difficulty: 8/10\nResume Impact: 8/10\nEstimated Build Time: 6–9 weeks\nProject 10 — API Gateway Management Platform\nAPI Gateway Management & Developer Portal Platform\nProblem Statement\nTeams building microservices need centralised API management: rate limiting, API key\nmanagement, versioning, request transformation, analytics, and a self-service developer\nportal with interactive API documentation.\nSystem Design\nHigh-Level Architecture\n• Proxy Layer: Custom Nginx + Node.js middleware for routing, transformation,\nauth\n• API Registry: OpenAPI spec storage; auto-generates Swagger UI docs\n• Key Management: API key generation, rotation, p"
+  },
+  {
+    "chunk_id": 48,
+    "page_number": 16,
+    "text": "r routing, transformation,\nauth\n• API Registry: OpenAPI spec storage; auto-generates Swagger UI docs\n• Key Management: API key generation, rotation, per-key rate limits, usage\ntracking\n• Analytics Pipeline: Request logs →Kinesis Firehose →S3 →Athena\n• Dev Portal: Next.js — browse APIs, get keys, test endpoints, view quota\nDatabase Design\n• apis — id, name, version, base_url, spec_url, status, owner_team\n• api_keys — id, key_hash, owner, api_id, rate_limit, quota, expires_at\n• usage_events — key_id, endpoint, method, status_code, latency, timestamp\n• DynamoDB: rate limit counters (TTL 1 min; atomic increment via UpdateItem)\nCloud Architecture\n• AWS API Gateway (HTTP API) as outer proxy; Lambda authoriser for API key\nvalidation\n• DynamoDB rate limit table: single-digit ms reads critical for "
+  },
+  {
+    "chunk_id": 49,
+    "page_number": 16,
+    "text": "• AWS API Gateway (HTTP API) as outer proxy; Lambda authoriser for API key\nvalidation\n• DynamoDB rate limit table: single-digit ms reads critical for low-latency auth\n• Kinesis Firehose: 60s buffering →S3 Parquet; Athena for SQL analytics\n• WAF attached to API Gateway: SQL injection, XSS, IP rate limiting rules\n• ACM certificates; Route 53 custom domain with health-check failover\nDifficulty & Impact Scores\nDevelopment Difficulty: 8/10\nCloud Difficulty: 8/10\nDevOps Difficulty: 7/10\nResume Impact: 8/10\nEstimated Build Time: 6–9 weeks\n13\n"
+  },
+  {
+    "chunk_id": 50,
+    "page_number": 17,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nProjects 11–15 — Rapid Summaries\nProject 11 — Infrastructure Monitoring System\nInfrastructure Monitoring & Alerting Platform\n• Custom Prometheus exporter for EC2/RDS/EKS metrics beyond CloudWatch defaults\n• Grafana dashboards with drill-down: region →account →service →instance\n• Alert fatigue reduction: alert correlation engine (Node.js) groups related alerts\n• Runbook automation: alert →Lambda →SSM Run Command for self-healing actions\n• Scores: Dev 7/10 · Cloud 8/10 · DevOps 9/10 · Impact 8/10\nProject 12 — CI/CD Management Dashboard\nUnified CI/CD Pipeline Visibility Dashboard\n• Aggregates Jenkins, GitHub Actions, GitLab CI via REST APIs\n• Deployment frequency, lead time, MTTR, change failure rate (DORA metrics)\n• "
+  },
+  {
+    "chunk_id": 51,
+    "page_number": 17,
+    "text": "Dashboard\n• Aggregates Jenkins, GitHub Actions, GitLab CI via REST APIs\n• Deployment frequency, lead time, MTTR, change failure rate (DORA metrics)\n• Pipeline comparison: which teams have the fastest build times, lowest failure rates\n• Cost per pipeline run attribution (EC2 runner time × pricing)\n• Scores: Dev 7/10 · Cloud 6/10 · DevOps 10/10 · Impact 8/10\nProject 13 — Cloud Resource Governance Platform\nCloud Resource Governance & Policy Enforcement Platform\n• AWS Config + custom Lambda rules for tagging compliance, encryption, public access\n• Resource drift detection: Terraform state vs actual AWS resource attributes\n• Automated remediation: non-compliant S3 bucket →Lambda applies encryption\n• Cost governance: orphaned resources (unattached EBS, idle EIP) auto-flagged\n• Scores: Dev 7/10 ·"
+  },
+  {
+    "chunk_id": 52,
+    "page_number": 17,
+    "text": " non-compliant S3 bucket →Lambda applies encryption\n• Cost governance: orphaned resources (unattached EBS, idle EIP) auto-flagged\n• Scores: Dev 7/10 · Cloud 10/10 · DevOps 8/10 · Impact 9/10\nProject 14 — Multi-Cloud Resource Manager\nMulti-Cloud Resource Inventory & Management Platform\n• Unified inventory across AWS, GCP, Azure using respective SDKs\n• Resource graph: visualise cross-cloud dependencies (S3 ↔GCS migration status)\n• Cost normalisation: USD spend per cloud per service in single view\n• Policy engine: define rules that apply across clouds (e.g. no public storage buckets)\n• Scores: Dev 9/10 · Cloud 10/10 · DevOps 8/10 · Impact 9/10\nProject 15 — FinOps Analytics System\nFinOps Analytics & Engineering Cost Attribution System\n• Tag-based cost attribution: maps AWS tags to business uni"
+  },
+  {
+    "chunk_id": 53,
+    "page_number": 17,
+    "text": "roject 15 — FinOps Analytics System\nFinOps Analytics & Engineering Cost Attribution System\n• Tag-based cost attribution: maps AWS tags to business units, features, squads\n• Unit economics: cost per API call, cost per active user, cost per transaction\n• Forecast engine: linear regression on 90-day spend →budget projection with CI\n• Chargeback reports: per-team PDF invoices generated monthly via Lambda + S3\n• Scores: Dev 7/10 · Cloud 8/10 · DevOps 6/10 · Impact 9/10\n14\n"
+  },
+  {
+    "chunk_id": 54,
+    "page_number": 18,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nGlobal UI Design System\nPremium Dark SaaS Design System\nColour Palette\nToken\nHex\nUsage\nbg-primary\n#0D1B2A\nPage background\nbg-surface\n#1A2A3A\nCard / Panel background\naccent-blue\n#00B4D8\nPrimary CTA, links, borders\naccent-gold\n#F4A261\nAlerts, warnings, highlights\nsuccess\n#2DC653\nSuccess states, healthy indicators\nerror\n#EF4444\nError states, critical alerts\ntext-primary\n#E2E8F0\nBody text\ntext-muted\n#8D99AE\nSecondary text, metadata\nTypography\n• Display: Inter 700 — Hero headings, project titles\n• Body: Inter 400/500 — Paragraphs, labels, form fields\n• Mono: JetBrains Mono — Code, IDs, metrics, timestamps\n• Scale: 12/14/16/20/24/32/48px modular scale\nGlassmorphism Component Recipe\nbackground: rgba(255, 255, 255, 0.04);\n"
+  },
+  {
+    "chunk_id": 55,
+    "page_number": 18,
+    "text": " — Code, IDs, metrics, timestamps\n• Scale: 12/14/16/20/24/32/48px modular scale\nGlassmorphism Component Recipe\nbackground: rgba(255, 255, 255, 0.04);\nbackdrop-filter: blur(16px);\n-webkit-backdrop-filter: blur(16px);\nborder: 1px solid rgba(255, 255, 255, 0.08);\nborder-radius: 16px;\nbox-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);\nAnimation Principles (Framer Motion)\n• Entrance: opacity:\n0→1, y:\n20→0, duration:\n0.4s, ease:\neaseOut\n• Hover: scale:\n1.02, border glow transition 200ms\n• Data refresh: AnimatePresence for smooth number transitions\n• Loading: Custom skeleton with shimmer gradient animation\nDashboard Layout\n• Fixed left sidebar (240px) with icon + label nav; collapses to 64px icon-only\n• Top header bar: breadcrumb + search + notifications + user avatar\n• Main content: 12-column CSS Grid; "
+  },
+  {
+    "chunk_id": 56,
+    "page_number": 18,
+    "text": "icon + label nav; collapses to 64px icon-only\n• Top header bar: breadcrumb + search + notifications + user avatar\n• Main content: 12-column CSS Grid; KPI cards span 3 cols; charts span 6 cols\n• Right panel (optional 320px): detail drawer for selected resource\n15\n"
+  },
+  {
+    "chunk_id": 57,
+    "page_number": 19,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nTop 5 Projects by Role — Hiring Probability Matrix\nFAANG-Level Shortlisting Probability Matrix\nRank\nProject\nSWE /\nFull Stack\nCloud\nEng\nDevOps\nEng\nSRE\n#1\nInternal Developer Platform\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆⋆\n#2\nMulti-Tenant SaaS Platform\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆◦\n⋆⋆⋆⋆◦\n⋆⋆⋆⋆◦\n#3\nEnterprise Incident Mgmt\n⋆⋆⋆⋆◦\n⋆⋆⋆⋆◦\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆⋆\n#4\nK8s Management Platform\n⋆⋆⋆◦◦\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆⋆\n⋆⋆⋆⋆⋆\n#5\nCloud Cost Optimization (FinOps)\n⋆⋆⋆⋆◦\n⋆⋆⋆⋆⋆\n⋆⋆⋆◦◦\n⋆⋆⋆⋆◦\nWhy These 5 Win:\n• IDP — Only 1 in 1000 MERN candidates has built an Internal Developer Platform.\nIt signals senior/staff-level thinking.\n• Multi-Tenant SaaS — Multi-tenancy, billing, and RBAC together prove product-\ngrade engineering. Solves a real startup/enterprise need.\n• Incident Management — SRE"
+  },
+  {
+    "chunk_id": 58,
+    "page_number": 19,
+    "text": " SaaS — Multi-tenancy, billing, and RBAC together prove product-\ngrade engineering. Solves a real startup/enterprise need.\n• Incident Management — SRE discipline (MTTD, MTTR, post-mortem culture) is\na top hiring signal for production-readiness.\n• K8s Platform — Custom K8s tooling shows depth beyond kubectl apply. Rare\nskill commanding premium salaries.\n• FinOps Dashboard — Cloud cost intelligence is a $billions industry. Shows business\nawareness + deep AWS knowledge.\n16\n"
+  },
+  {
+    "chunk_id": 59,
+    "page_number": 20,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nResume & Interview Coverage Map\nCategory\nSkills Demonstrated\nInterview Topics Covered\nSystem Design\nMicroservices,\nevent-driven\narch,\nCQRS, saga pattern\nHLD/LLD rounds, scalability ques-\ntions\nCloud\nVPC, IAM, EKS, Lambda, S3, SQS,\nSNS, EventBridge, DynamoDB\nAWS SAA/SysOps exam topics\nDevOps\nCI/CD\npipelines,\nGitOps,\nIaC,\ncanary/blue-green deploy\nDevOps\ninterviews,\nSRE\ncoding\nrounds\nSecurity\nJWT, RBAC, KMS, Secrets Manager,\nOWASP Top 10, WAF\nSecurity rounds, compliance ques-\ntions\nObservability\nDistributed tracing, metrics, logging,\nalerting, SLOs\nProduction incident scenarios\nDatabase\nMongoDB sharding, Redis patterns,\nDynamoDB design\nDB design rounds, CAP theorem\nFrontend\nReal-time dashboards, WebSockets,\nReact perf"
+  },
+  {
+    "chunk_id": 60,
+    "page_number": 20,
+    "text": "enarios\nDatabase\nMongoDB sharding, Redis patterns,\nDynamoDB design\nDB design rounds, CAP theorem\nFrontend\nReal-time dashboards, WebSockets,\nReact performance\nFrontend system design, UI rounds\nWhat NOT to Build — Disqualifiers\nProjects That Hurt Your Resume:\n• q Todo / Notes / Weather / Chat Apps — seen by every recruiter, signal no problem-\nsolving depth\n• q Basic CRUD E-Commerce — no architecture complexity, no cloud depth\n• q Blog Websites — zero engineering signal for senior roles\n• q AI-Generated-Looking UIs — recruiters can spot them; signals you copy-pasted,\nnot designed\n• q Generic Portfolio Sites — expected, not impressive\nRule: If the project could be built in a weekend with a YouTube tutorial, it does not belong\non a senior-level resume.\n17\n"
+  },
+  {
+    "chunk_id": 61,
+    "page_number": 21,
+    "text": "Elite Resume Projects — MERN + Cloud + DevOps\nFAANG-Level Architect Edition\nProject Timeline & Priority Guide\nPhase\nProject\nTimeline\nPhase 1 (Core)\nMulti-Tenant SaaS Platform\nWeeks 1–10\nPhase 1 (Core)\nCloud Cost Optimization Dashboard\nWeeks 1–7\nPhase 2 (SRE)\nEnterprise Incident Management\nWeeks 8–18\nPhase 2 (SRE)\nK8s Management Platform\nWeeks 10–22\nPhase 3 (IDP)\nInternal Developer Platform\nWeeks 18–32\nRecommendation: Complete Phase 1 first for immediate resume impact. Phase 3 (IDP)\nis the career-defining project — invest in it seriously.\nFinal Architect’s Note\nFAANG Architect’s Closing Thoughts\nBuilding these projects is not about finishing them — it is about understanding every\narchitectural decision you made. A recruiter asking “why did you choose SQS over\nKafka here?” or “how would you "
+  },
+  {
+    "chunk_id": 62,
+    "page_number": 21,
+    "text": "hem — it is about understanding every\narchitectural decision you made. A recruiter asking “why did you choose SQS over\nKafka here?” or “how would you handle 10× traffic spikes in your multi-tenant system?”\nis not a trick question — it is the interview.\nThree things that separate hired candidates:\n1. They can draw the architecture from memory on a whiteboard\n2. They know the failure modes and trade-offs of every component\n3. They have production metrics (latency, cost, uptime) to quote\nThe project on your resume is your first-round interview. Make it impossible\nto ignore.\n18\n"
+  }
+]

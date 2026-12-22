@@ -206,9 +206,12 @@ function App() {
           const data = await queryDocument('answer', document.id, text)
           turn = { answer: data.answer, pages: data.retrieved_pages }
         } catch (error) {
-          if (error.status !== 502) throw error
+          if (error.status !== 502 && error.status !== 503) throw error
           const data = await queryDocument('excerpts', document.id, text)
-          turn = { results: data.results, notice: 'The answer service is unavailable. Here are the closest passages from your PDF.' }
+          const notice = error.status === 503
+            ? 'Gemini is temporarily busy. Here are the closest passages from your PDF. Try asking again shortly.'
+            : 'The answer service is unavailable. Here are the closest passages from your PDF.'
+          turn = { results: data.results, notice }
         }
       }
       setTurns((previous) => [...previous, { question: text, ...turn }])

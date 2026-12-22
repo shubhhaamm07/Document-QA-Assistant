@@ -1,10 +1,16 @@
+import logging
 import os
 from pathlib import Path
 
 from dotenv import load_dotenv
 from google import genai
+from google.genai._interactions_errors import InternalServerError
 
 load_dotenv(Path(__file__).with_name(".env"))
+
+
+class GeminiUnavailableError(RuntimeError):
+    pass
 
 
 def generate_answer(question, chunks):
@@ -36,14 +42,28 @@ def generate_answer(question, chunks):
     {question}
     """
 
+    primary_model = os.environ["GEMINI_MODEL"]
+    fallback_model = "gemini-3.5-flash-lite"
     with genai.Client(
-        api_key=os.environ["GEMINI_API_KEY"]
+        api_key=os.environ["GEMINI_API_KEY"],
+        http_options=genai.types.HttpOptions(
+            retry_options=genai.types.HttpRetryOptions(attempts=3)
+        ),
     ) as client:
-        response = client.interactions.create(
-            model=os.environ["GEMINI_MODEL"],
-            system_instruction=instructions,
-            input=prompt
-        )
+        for model in dict.fromkeys((primary_model, fallback_model)):
+            try:
+                response = client.interactions.create(
+                    model=model,
+                    system_instruction=instructions,
+                    input=prompt,
+                )
+                break
+            except InternalServerError as error:
+                if error.status_code != 503:
+                    raise
+                logging.warning("Gemini model %s is temporarily unavailable", model)
+        else:
+            raise GeminiUnavailableError("Gemini is temporarily busy. Please try again shortly.")
 
     answer = (response.output_text or "").strip()
 
